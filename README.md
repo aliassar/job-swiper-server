@@ -1,5 +1,8 @@
 # Job Swiper Backend Server
 
+> **Retired.** Job Swiper only runs so the files of past applications stay easy to get; ApplyFlow replaced it. Its
+> n8n-based document generation was removed on 2026-12-08. See [infra/README.md](infra/README.md).
+
 A production-ready backend server for the Job Swiper application built with Hono (TypeScript), Drizzle ORM, and PostgreSQL.
 
 > **⚠️ Repository Naming Note:** This repository is named `job-swipper-server` (with double 'p'), while the client repository is `job-swiper` (single 'p'). This naming inconsistency is historical and does not affect functionality.
