@@ -14,12 +14,3 @@ swiper.applyflo.me {
 	}
 	header Strict-Transport-Security "max-age=31536000"
 }
-
-# n8n (infra/n8n): its own sign-in; webhooks under /webhook/.
-n8n.applyflo.me {
-	encode zstd gzip
-	reverse_proxy 127.0.0.1:5678 {
-		flush_interval -1
-	}
-	header Strict-Transport-Security "max-age=31536000"
-}

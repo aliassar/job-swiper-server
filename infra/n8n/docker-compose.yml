@@ -1,3 +1,8 @@
+# RETIRED on 2026-12-08: not running on the server (no workflow had run for at least a week). Kept so it can come back:
+# its volumes (n8n_n8n, n8n_db) are still there, and a dump, the env files and this file are in
+# /var/backups/n8n-retired-20261208/ (root only). The data was migrated to 2.50.8, so start it at this version or newer.
+# To bring it back: the command below, plus the n8n.applyflo.me block in infra/Caddyfile (git history) and a reload.
+#
 # n8n for Job Swiper's resume generation (https://n8n.applyflo.me through Caddy) with its own Postgres. One process
 # in regular mode: a queue worker and Redis would cost ~1 GB for no benefit at this volume. Not backed up.
 # Secrets (N8N_ENCRYPTION_KEY, database password) in /etc/old-swiper/n8n.env and n8n-db.env, root only.
