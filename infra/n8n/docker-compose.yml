@@ -6,7 +6,7 @@ name: n8n
 
 services:
   n8n:
-    image: n8nio/n8n:2.44.6
+    image: n8nio/n8n:2.50.8
     env_file: /etc/old-swiper/n8n.env
     environment:
       DB_TYPE: postgresdb
